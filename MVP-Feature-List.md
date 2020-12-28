@@ -3,34 +3,28 @@
    * Sign up, sign in, log out
       * Allow multiple of the same user name
       * Unique email
-      * Helpers/Helpees render a different user page
    * Demo guest login to try the site out
-   * Only logged in users can give helping hands/testimony
-   * Helpees/Helpers have a short profile page with a name, email, short bio, image
-### 3. Tasks
-   * Helpers/Helpees have a task list
-      * Category (from a limited list? gardening/yard work, grocery shopping, misc shopping, misc. tasks(trash takeout, etc.)
-      * Specifications/Notes
-### 4. Testimony
-   * Logged in helper/helpee can leave testimony on each other's page
-     * Testimony can be deleted or edited
-### 5. Give a Helping Hand (Search Bar)
-   * Capability to search by any key terms
-      * Two search boxes: one terms, one location
-      * Filter by keywords leaving out articles (a, an, the, etc.)
-### 6. Helping Hands (Ratings) (optional)
-   * Logged in users can like helpee pages/helper profiles
-   * Helpee pages display a like count
-### 7. Map (Google API)(optional)
-   * Map that displays the helpers current location and the helpees location where they want to give a helping hand
-### 8. Misc
+### 3. Creating Routes
+   * User makes a route to avoid lava
+### 4. Training Logs
+   * Workout feed of completed workouts
+     * Workout information rendered in weekly format
+### 5. Workout Stats/Totals
+   * Users can click on individual workouts to find out more information
+### 6. Activity Feed
+   * Displays the most recent activities of the user
+### 7. Friends(bonus)
+   * Users can add friends
+### 8. Workout Comments(bonus)
+   * Users can comment on friends' workouts
+### 9. Social Feed(bonus)
+   * A feed that displays your friends' workouts
+### 10. Misc
    * Splash/landing page
-     * Home page lists testimonies from Helpees page
-     * All people can read testimonies
    * About link
    * Favicon
    * Clear out any publicly readable console.logs/errors
-### 9. Production README
+### 11. Production README
    * Brief explanation of what the app is and does
    * How to start development environment
    * Technologies used
